@@ -1,5 +1,5 @@
 context:
-  version: "5.0.4"
+  version: "5.0.5"
 
 package:
   name: liquibase-postgresql
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/liquibase/liquibase-postgresql/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: cadba5a2cfa6a1ddd172d4801ef39ed9295154fa5634dd2a351b474de3e802e5
+  sha256: 8d63a5b39138fc84d2ac4dfca5371fc3e029e9ea272eb7424ac4e5c78ef80ce0
 
 build:
   number: 0
